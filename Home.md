@@ -39,7 +39,7 @@ _The process of translating a data structure and its object state into a format 
 
 # Apache Avro
 * Avro was designed by Doug Cutting,the creator of Hadoop with the goal of making it more friendly to dynamic environments (Python, Ruby, Pig, Hive, etc) where code generation is often an unnecessary and an unwanted step.
-*In Avro,Data is always accompanied by schema
+* In Avro,Data is always accompanied by schema
 * Support for dynamic typing-code generation is not required
 * The data is not tagged resulting in small serialization size
 * Avro is also an RPC framework
