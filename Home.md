@@ -26,16 +26,16 @@ Welcome to the DataSerialization wiki!
 5.Apache Avro and many more
 
 # Google Protocol Buffers
-Protocol buffers are a language-neutral, platform-neutral extensible mechanism for serializing structured data.
-Protocol Buffers is widely used at Google for storing and interchanging all kinds of structured information. The method serves as a basis for a custom remote procedure call (RPC) system that is used for nearly all inter-machine communication at Google.
-Protocol Buffers is very similar to the Apache Thrift protocol (used by Facebook for example), except that the public Protocol Buffers implementation does not include a concrete RPC protocol stack to use for defined services.
-
-PB was designed to be layered over an (existing) RPC mechanism.
+* Protocol buffers are a language-neutral, platform-neutral extensible mechanism for serializing structured data.
+* Protocol Buffers is widely used at Google for storing and interchanging all kinds of structured information. The method serves as a basis for a custom remote procedure call (RPC) system that is used for nearly all inter-machine communication at Google.
+* Protocol Buffers is very similar to the Apache Thrift protocol (used by Facebook for example), except that the public Protocol Buffers implementation does not include a concrete RPC protocol stack to use for defined services.
+* PB was designed to be layered over an (existing) RPC mechanism.
 
 # Apache Thrift
-"A software framework for scalable cross-language services development".In simpler words, it allows for easy exchange of data between applications written in different languages. Thrift also provides us RPC framework.
-Thrift allows developers to define datatypes and service interfaces in a single language-neutral file and generate all the necessary code to build RPC clients and servers
-Unlike Protocol Buffers,Thrift makes RPC a first class citizen.Thrift compiler provides a variety of transport options (network, file, memory),and also tries to target many more languages.
+* "A software framework for scalable cross-language services development".In simpler words, it allows for easy exchange of data between applications written in different languages.
+* Thrift also provides us RPC framework.
+* Thrift allows developers to define datatypes and service interfaces in a single language-neutral file and generate all the necessary code to build RPC clients and servers
+* Unlike Protocol Buffers,Thrift makes RPC a first class citizen.Thrift compiler provides a variety of transport options (network, file, memory),and also tries to target many more languages.
 
 # Apache Avro
 * Avro was designed by Doug Cutting,the creator of Hadoop with the goal of making it more friendly to dynamic environments (Python, Ruby, Pig, Hive, etc) where code generation is often an unnecessary and an unwanted step.
