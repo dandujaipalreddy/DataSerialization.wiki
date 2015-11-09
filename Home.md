@@ -1,9 +1,9 @@
 Welcome to the DataSerialization wiki!
 
 # Serialization
--->**Serialization is the process of converting an object into a stream of bytes in order to store the object or transmit it to memory, a database, or a file. It's main purpose is to save the state of an object in order to be able to recreate it when needed. The reverse process is called deserialization**.
+**Serialization is the process of converting an object into a stream of bytes in order to store the object or transmit it to memory, a database, or a file. It's main purpose is to save the state of an object in order to be able to recreate it when needed. The reverse process is called deserialization**.
 
--->_The process of translating a data structure and its object state into a format that can be stored in a memory buffer, file or transported on a network.End goal being that it can be reconstructed in another computer environment_
+_The process of translating a data structure and its object state into a format that can be stored in a memory buffer, file or transported on a network.End goal being that it can be reconstructed in another computer environment_
 
 #Why We Need to Serialize the Data?
 * Persist Objects [Store and later Retrieve them] 
