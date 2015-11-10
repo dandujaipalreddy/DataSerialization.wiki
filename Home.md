@@ -45,3 +45,10 @@ _The process of translating a data structure and its object state into a format 
 * Avro is also an RPC framework
 
 [More about Avro](https://blog.cloudera.com/blog/2011/05/three-reasons-why-apache-avro-data-serialization-is-a-good-choice-for-openrtb/)
+
+# Comparisons
+
+#References
+[Which One To Use](https://www.igvita.com/2011/08/01/protocol-buffers-avro-thrift-messagepack/)
+[Performance Comparison](https://code.google.com/p/thrift-protobuf-compare/wiki/Benchmarking) 
+[Performance Comparison](https://github.com/eishay/jvm-serializers/wiki)
